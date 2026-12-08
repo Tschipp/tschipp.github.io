@@ -3,7 +3,7 @@ This mod adds this feature to Minecraft.
 
 ## Features
 
-To get a personal horse, you first need to sit on one (works on llamas too!) and press the P key.
+To get a personal horse, you first need to sit on one (works on llamas too!) and press the O key (P key on 1.20.1 and older).
 If that horse isn't already owned by another player, that horse becomes your personal horse. You can only have one personal horse at a time.
 To then call that horse, you need to press the V key. If your horse is near you, it will try to walk to you.
 If it is further away it will teleport to you. It can event follow you through dimensions (configurable)!

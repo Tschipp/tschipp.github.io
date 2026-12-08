@@ -48,4 +48,4 @@ If you ever want to cancel a build, just stop sneaking.
 
 In the config, things like build mode indicator position, placement ranges, white- and blacklists and other options can be configured.
 
-Additionally, building ranges and all other limits [can be configured](https://github.com/Tschipp/Linear/wiki/CraftTweaker-Integration) for each player using [Crafttweaker](https://minecraft.curseforge.com/projects/crafttweaker?gameCategorySlug=mc-mods&projectID=239197).
+Additionally, building ranges and all other limits can be configured for each player using the /linear command (on 1.12.2, this is done with [CraftTweaker](https://github.com/Tschipp/Linear/wiki/CraftTweaker-Integration)).
