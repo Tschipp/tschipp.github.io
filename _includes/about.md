@@ -1,5 +1,5 @@
 ### Hi!
-I'm Tschipp, I'm a Computer Science student and I make mods in my free time! You might know me
+I'm Tschipp, I'm a Computer Science graduate and I make mods in my free time! You might know me
 from CarryOn, Animania or any of my other projects!
 
 I have been making mods since 2014, and use Eclipse to make them. I mainly use Forge, altough I
