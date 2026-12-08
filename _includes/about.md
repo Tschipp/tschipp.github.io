@@ -2,8 +2,8 @@
 I'm Tschipp, I'm a Computer Science graduate and I make mods in my free time! You might know me
 from CarryOn, Animania or any of my other projects!
 
-I have been making mods since 2014, and use Eclipse to make them. I mainly use Forge, altough I
-did experiment with Fabric a while ago.
+I have been making mods since 2014, and use Eclipse to make them. My current mods are available
+for Forge, NeoForge and Fabric.
 Most of my mods are open source, and you can find them on [GitHub](https://github.com/Tschipp).
 I also work on a Bedrock-Marketplace team called the [Razzleberries](https://razzleberri.es/).
 
